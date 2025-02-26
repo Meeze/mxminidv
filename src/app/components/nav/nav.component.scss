@@ -1,0 +1,54 @@
+@import "../../../styles/variable";
+
+.navbar {
+  display: flex;
+  flex-direction: row;
+  background-color: darken($rouge, 10%);
+  justify-content: space-between;
+  height: $navbar-height;
+  padding: $navbar-padding;
+  font-size: $nav-font-size;
+
+  .navbar-logo {
+    margin-left: $navbar-space;
+    img {
+      height: 100%;
+      width: auto;
+    }
+  }
+
+  .navbar-lang {
+    margin-right: $navbar-space;
+  }
+
+  .navbar-list {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    margin: 0;
+    padding: 0;
+
+
+    .navbar-list-entry {
+      &:hover {
+        font-size: 105%;
+      }
+      a {
+        font: $nav-font-size;
+        color: $dark-blue;
+        -webkit-text-stroke: $nav-stroke;
+        text-decoration: none;
+        font-weight: bold;
+        &:hover {
+          color: $white;
+        }
+        &.active {
+          border-bottom: 4px dotted $light-purple;
+          border-radius: $border-radius;
+        }
+      }
+    }
+  }
+}

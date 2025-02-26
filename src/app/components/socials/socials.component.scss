@@ -1,0 +1,54 @@
+@import "../../../styles/variable";
+
+.social-container {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-bottom: $build-unit*4;
+
+  .social-links {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    flex-flow: row wrap;
+    gap: 1%;
+
+    .social-card {
+      width: 20%;
+
+      background: $white;
+      border-radius: $border-radius-cards;
+
+      .social-card-inner {
+        padding: $build-unit*3;
+
+        .social-card-link {
+          display: inline-flex;
+          align-items: center;
+
+          text-decoration: none;
+          transition: color 0.3s;
+
+          .social-icon {
+            width: 48px;
+            height: auto;
+            vertical-align: middle;
+            margin-right: $build-unit;
+          }
+
+          .social-card-name {
+            font-size: 2rem;
+            font-weight: bold;
+            color: $light-purple;
+            -webkit-text-stroke: $no-stroke;
+          }
+
+          &:hover {
+            color: #00d1b2; // highlight color on hover
+          }
+        }
+      }
+    }
+  }
+
+}

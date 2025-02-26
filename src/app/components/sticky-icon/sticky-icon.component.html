@@ -1,0 +1,13 @@
+<div class="sticky-icon">
+  <button class="icon-button" [attr.aria-label]="ariaLabel" (click)="openModal()">
+    <img [src]="iconSrc" alt="{{ ariaLabel }}" class="icon-image">
+  </button>
+</div>
+
+<!-- Modal Integration -->
+<app-modal [isVisible]="isModalVisible" (close)="closeModal()">
+  <div class="modal-body">
+    <h2>Kontaktieren Sie uns</h2>
+    <p>Haben Sie Fragen oder benötigen Sie Unterstützung? Füllen Sie das Formular aus und wir melden uns bei Ihnen.</p>
+  </div>
+</app-modal>

@@ -1,0 +1,48 @@
+<div class="contact-form-container">
+  <h1 class="main-header">Contact Us</h1>
+  <form [formGroup]="contactForm" (ngSubmit)="onSubmit()">
+    <div class="form-group small-field">
+      <label for="name">Name</label>
+      <input
+        id="name"
+        formControlName="name"
+        [class.invalid]="contactForm.get('name')?.invalid && contactForm.get('name')?.touched"
+        placeholder="Your Name" />
+
+      <div class="error-message" *ngIf="contactForm.get('name')?.invalid && contactForm.get('name')?.touched">
+        Name is required.
+      </div>
+    </div>
+
+    <div class="form-group small-field">
+      <label for="email">Email</label>
+      <input
+        id="email"
+        formControlName="email"
+        [class.invalid]="contactForm.get('email')?.invalid && contactForm.get('email')?.touched"
+        placeholder="Your Email" />
+
+      <div class="error-message" *ngIf="contactForm.get('email')?.invalid && contactForm.get('email')?.touched">
+        A valid email is required.
+      </div>
+    </div>
+
+    <div class="form-group field">
+      <label for="message">Message</label>
+      <textarea
+        id="message"
+        formControlName="message"
+        [class.invalid]="contactForm.get('message')?.invalid && contactForm.get('message')?.touched"
+        placeholder="Your Message"></textarea>
+
+      <div class="error-message" *ngIf="contactForm.get('message')?.invalid && contactForm.get('message')?.touched">
+        Message is required (min 10 characters).
+      </div>
+    </div>
+
+    <button class="contact-form-button" type="submit" [disabled]="isSubmitting">Send Message</button>
+  </form>
+
+  <div class="success" *ngIf="successMessage">{{ successMessage }}</div>
+  <div class="error" *ngIf="errorMessage">{{ errorMessage }}</div>
+</div>

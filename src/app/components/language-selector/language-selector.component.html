@@ -1,0 +1,18 @@
+<div class="lang-selector">
+  <button
+    [class.active]="selectedLanguage === 'en'"
+    (click)="switchLanguage('en')"
+    aria-label="Switch to English"
+  >
+    <img src="english.png" alt="English Flag" width="24" height="16">
+    <label class="lang-selector-item">English</label>
+  </button>
+  <button
+    [class.active]="selectedLanguage === 'de'"
+    (click)="switchLanguage('de')"
+    aria-label="Switch to German"
+  >
+    <img src="de.png" alt="German Flag" width="24" height="16">
+    <label class="lang-selector-item">German</label>
+  </button>
+</div>

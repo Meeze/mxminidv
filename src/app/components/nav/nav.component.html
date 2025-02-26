@@ -1,0 +1,9 @@
+<nav class="navbar">
+  <img class="navbar-logo" src="logov1.jpg">
+  <ul class="navbar-list">
+    <li class="navbar-list-entry" *ngFor="let link of navLinks">
+      <a  [routerLink]="link.path" routerLinkActive="active">{{ link.label }}</a>
+    </li>
+  </ul>
+  <div class="navbar-lang"><app-language-selector></app-language-selector></div>
+</nav>

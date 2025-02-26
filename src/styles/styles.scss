@@ -1,0 +1,24 @@
+@import "variable";
+html {
+  box-sizing: border-box;
+}
+body {
+  font-family: sans-serif;
+  background-color: $background-color;
+  color: lightgray;
+  line-height: $base-line-height;
+  font-size: $base-font-size;
+  -webkit-text-stroke: $base-stroke;
+  margin: 0 !important;
+
+}
+
+.main-header {
+  color: $white;
+  font-size: $header-font-size;
+  line-height: $header-font-size;
+  -webkit-text-stroke: $header-stroke;
+  font-weight: bold;
+  text-align: center;
+  margin: 0;
+}

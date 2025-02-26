@@ -1,0 +1,15 @@
+<div class="social-container">
+  <h2 class="main-header">Send us a message</h2>
+  <div>We'd love to hear from you! Whether you have a question, an inquiry, or just want to interact with us, feel free to reach out via our social channels:</div>
+
+  <ul class="social-links">
+    <li class="social-card" *ngFor="let link of socialLinks">
+      <div class="social-card-inner">
+        <a class="social-card-link"[href]="link.url" target="_blank" rel="noopener noreferrer">
+          <img [src]="link.icon" [alt]="link.name" class="social-icon">
+          <span class="social-card-name">{{ link.name }}</span>
+        </a>
+      </div>
+    </li>
+  </ul>
+</div>

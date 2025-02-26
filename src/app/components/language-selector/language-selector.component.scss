@@ -1,0 +1,41 @@
+@import "../../../styles/variable";
+.lang-selector {
+  font: $small-font-size;
+  -webkit-text-stroke: $small-stroke;
+  display: flex;
+  flex-direction: column;  // Arrange buttons in a column
+  align-items: center;     // Center buttons horizontally
+  justify-content: center;
+  gap: $build-unit;
+  height: $navbar-height;
+
+  .lang-selector-item {
+    color: $white;
+    font-weight: bold;
+  }
+  button {
+    background: none;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: $build-unit 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: $build-unit;
+
+    &:hover {
+      background: $primary-color;
+    }
+
+    &.active {
+      background: $light-purple;
+      .lang-selector-item {
+
+      }
+    }
+  }
+
+  img {
+    display: inline-block;
+  }
+}

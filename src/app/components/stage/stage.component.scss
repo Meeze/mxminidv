@@ -1,0 +1,71 @@
+@import "../../../styles/variable";
+.stage-content {
+  // Make the stage full width and a certain height
+  width: inherit;
+  height: 85vh; // Adjust as needed
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  // Background image and overlay
+  background:
+    linear-gradient(
+        rgba(0,0,0,0.4),
+        rgba(0,0,0,0.4)
+    ),
+    url("https://www.eventproductionnetwork.org/wp-content/uploads/2015/11/rsn-stage-lights.jpg");
+; // Update path as needed
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  padding: 2rem;
+
+  .stage-header {
+    font-size: 6rem;
+    margin-bottom: $build-unit*2;
+    color: $white;
+    -webkit-text-stroke: $stage-stroke;
+  }
+
+  .stage-buttons {
+    display: flex;
+    flex-flow: row;
+    gap: $build-unit*2;
+    margin-bottom: $build-unit*12;
+
+   .stage-button {
+     min-width: 12.5vw;
+     min-height: 5vh;
+     background-color: lighten($dark-blue, 10%);
+     border: $build-unit/4 solid lighten($dark-blue, 10%);
+     border-radius: $border-radius;
+     padding: $build-unit $build-unit*2;
+     cursor: pointer;
+     transition: background-color 0.3s;
+     font-size: $button-font-size;
+     .stage-link {
+
+       font-weight: bold;
+       color: $white;
+       text-decoration: none;
+       &:hover {
+         color: $light-purple;
+         font-size: 105%;
+       }
+     }
+   }
+  }
+
+  .stage-subtext {
+    font-size: 2.2rem;
+    margin-bottom: $build-unit*6;
+    max-width: 600px;
+    color: $white;
+  }
+
+
+}

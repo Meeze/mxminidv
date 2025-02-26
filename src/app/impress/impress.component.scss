@@ -1,0 +1,20 @@
+@import "../../styles/variable";
+.impress-container {
+  padding-top: $build-unit*3;
+  max-width: 60vw;
+  justify-self: center;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  -webkit-text-stroke: unset !important;
+  background: darken($purple, 20%);
+
+
+  p {
+    margin-bottom: 0;
+    padding-bottom: $build-unit*3;
+  }
+
+  strong {
+    font-weight: bold;
+  }
+}

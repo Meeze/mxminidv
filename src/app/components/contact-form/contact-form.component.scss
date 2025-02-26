@@ -1,0 +1,96 @@
+@import "../../../styles/variable";
+.contact-form-container {
+  -webkit-text-stroke: unset;
+  max-width: 80vw;
+  margin: 2rem auto;
+  font-family: Arial, sans-serif;
+
+  .main-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+
+  .form-group {
+    margin-bottom: 1rem;
+    -webkit-text-stroke: unset;
+
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      -webkit-text-stroke: unset;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      -webkit-text-stroke: unset;
+      padding: 0.75rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 1rem;
+      box-sizing: border-box;
+
+      &.invalid {
+        border-color: red;
+      }
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+      -webkit-text-stroke: unset;
+    }
+
+    .error-message {
+      color: red;
+      font-size: 0.875rem;
+      -webkit-text-stroke: unset;
+      margin-top: 0.5rem;
+    }
+  }
+
+  .contact-form-button {
+    -webkit-text-stroke: unset;
+    margin-left: 25%;
+    width: 50%;
+    justify-content: center;
+    padding: 0.75rem;
+    background: $light-purple;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+
+    &:disabled {
+      background: #ccc;
+      cursor: not-allowed;
+    }
+
+    &:not(:disabled):hover {
+      background: $purple;
+    }
+  }
+
+  .success {
+    margin-top: 1rem;
+    color: green;
+    text-align: center;
+  }
+
+  .error {
+    margin-top: 1rem;
+    color: red;
+    text-align: center;
+  }
+  .small-field {
+    margin-left: 33.3%;
+    width: 33.3%;
+  }
+  .field {
+    margin-left: 25%;
+    width: 50%;
+    min-height: 10vh;
+  }
+}

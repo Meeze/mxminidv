@@ -1,0 +1,62 @@
+
+
+// Fonts
+$font-family: 'Arial, sans-serif';
+$base-font-size: 1.5rem;
+$base-line-height: 2.75rem;
+$small-font-size: 0.5rem;
+$header-font-size: 3rem;
+$button-font-size: 1.5rem;
+
+$footer-header-font-size: 2rem;
+$footer-base-font-size: 1rem;
+
+$build-unit: 0.5rem;
+
+// Spacing
+$spacing-small: 0.5rem;
+$spacing-medium: 1rem;
+$spacing-large: 2rem;
+
+// Borders
+$border-radius: 4px;
+$border-radius-cards: $build-unit;
+
+//company colors
+$white: #fff;
+$light-blue: #90d8f4;
+$blue: #82baf0;
+$dark-blue: #223a76;
+$lila: #a838f0;
+$rouge: #402a5c;
+$purple: #3d3477;
+$purple-25: lighten($purple, 25%);
+$light-purple: #614ec5;
+$black: #000;
+$black-blue: #203973;
+$grey-blue: #678ac8;
+
+  // Colors
+$primary-color: $light-blue;
+$secondary-color: $dark-blue;
+$text-color: $purple;
+$background-color: $black;
+
+$stroke-primary: 0.04rem $purple-25;
+$stroke-primary-small: 0.01rem $purple-25;
+$stroke-primary-hover: 0.04rem darken($primary-color, 25%);
+$header-stroke: 0.1rem $light-blue;
+$stage-stroke: 0.1rem $dark-blue;
+$no-stroke: 0.0rem #fff;
+$base-stroke: 0.04rem $light-blue;
+$small-stroke: 0.01rem $light-blue;
+
+//Nav
+$navbar-height: 4.5rem;
+$navbar-padding: $build-unit;
+$nav-font-size: 3rem;
+$navbar-space: 1rem;
+$nav-stroke: 0.04rem $white;
+$nav-stroke-hover: 0.04rem $lila;
+$nav-hover-bg: $rouge;
+
