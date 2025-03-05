@@ -1,7 +1,7 @@
 @import "../../../styles/variable";
 .lang-selector {
   font: $small-font-size;
-  -webkit-text-stroke: $small-stroke;
+  -webkit-text-stroke: $lang-stroke;
   display: flex;
   flex-direction: column;  // Arrange buttons in a column
   align-items: center;     // Center buttons horizontally

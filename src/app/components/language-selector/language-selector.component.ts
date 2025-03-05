@@ -9,9 +9,10 @@ import {TranslateService} from '@ngx-translate/core';
   styleUrls: ['./language-selector.component.scss']
 })
 export class LanguageSelectorComponent {
-  selectedLanguage: 'en' | 'de' = 'en';
+  selectedLanguage: 'en' | 'de' = 'de';
 
   constructor( private translate: TranslateService) {
+    this.switchLanguage(this.selectedLanguage);
   }
 
   switchLanguage(lang: 'de'|'en') {

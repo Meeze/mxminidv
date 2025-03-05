@@ -8,9 +8,8 @@ body {
   color: lightgray;
   line-height: $base-line-height;
   font-size: $base-font-size;
-  -webkit-text-stroke: $base-stroke;
+  -webkit-text-stroke: $webkit-default-stroke;
   margin: 0 !important;
-
 }
 
 .main-header {

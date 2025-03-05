@@ -3,7 +3,7 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  background: darken($rouge, 10%);
+  background: $rouge-dark10;
   color: $white;
   padding: $build-unit*4;
 

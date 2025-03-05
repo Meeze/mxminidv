@@ -1,9 +1,13 @@
+@use "sass:color";
 @import "../../../styles/variable";
+
+
+
 
 .navbar {
   display: flex;
   flex-direction: row;
-  background-color: darken($rouge, 10%);
+  background-color: color.adjust($rouge, $lightness: -10%);
   justify-content: space-between;
   height: $navbar-height;
   padding: $navbar-padding;
@@ -37,13 +41,15 @@
       }
       a {
         font: $nav-font-size;
-        color: $dark-blue;
-        -webkit-text-stroke: $nav-stroke;
+        color: $light-blue;
+        -webkit-text-stroke: $lang-stroke;
         text-decoration: none;
         font-weight: bold;
+
         &:hover {
           color: $white;
         }
+
         &.active {
           border-bottom: 4px dotted $light-purple;
           border-radius: $border-radius;

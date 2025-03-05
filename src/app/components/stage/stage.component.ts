@@ -15,8 +15,8 @@ import { TranslateModule } from '@ngx-translate/core';
 })
 export class StageComponent {
   buttons  =[
-    {label: "Get Started", url: "services"},
-    {label: "Contact us", url: "contact"}
+    {label: "HOME-BUTTON-TEXT1", url: "services"},
+    {label: "HOME-BUTTON-TEXT2", url: "contact"}
   ];
 
 }

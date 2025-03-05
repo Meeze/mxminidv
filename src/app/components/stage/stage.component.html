@@ -1,10 +1,10 @@
 <div class="stage-content">
   <h1 class="stage-header main-header">{{ 'HOME-STAGE-HEADLINE' | translate }}</h1>
-  <p class="stage-subtext">Experience the best services brought to you by Mx Media</p>
+  <p class="stage-subtext">{{ 'HOME-STAGE-TEXT' | translate }}</p>
   <div class="stage-buttons">
   <ng-container  *ngFor="let btn of buttons">
     <button class="stage-button">
-      <a class="stage-link" href="{{btn.url}}">{{ btn.label }}</a>
+      <a class="stage-link" href="{{btn.url}}">{{ btn.label | translate }}</a>
     </button>
   </ng-container>
   </div>

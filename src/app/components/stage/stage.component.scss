@@ -24,12 +24,39 @@
 
   padding: 2rem;
 
+  $stage-headline-color: #ffffff;
+  $stage-subtext-color: $dark-blue;
+  $text-shadow-color: rgba(255, 255, 255, 1);
+
+
   .stage-header {
-    font-size: 6rem;
-    margin-bottom: $build-unit*2;
-    color: $white;
-    -webkit-text-stroke: $stage-stroke;
+    font-size: 8rem;
+    line-height: 0rem;
+    margin-bottom: $build-unit;
+    margin-top: 100px;
+    color: $stage-headline-color;
+    font-weight: bolder;
+    -webkit-text-stroke: 0.25rem $light-blue;
   }
+
+  .stage-subtext {
+    font-size: 6rem;
+    line-height: 6rem;
+    margin-bottom: $build-unit*6;
+    max-width: 50vw;
+    color: $grey-blue;
+    font-weight: bolder;
+    -webkit-text-stroke: $webkit-primary-stroke;
+    &:hover {
+      //text-decoration: underline $build-unit/2 #fff;
+      //zoom: 110%;
+      background-color: $grey;
+      border-radius: 2px;
+    }
+
+  }
+
+
 
   .stage-buttons {
     display: flex;
@@ -53,18 +80,12 @@
        color: $white;
        text-decoration: none;
        &:hover {
-         color: $light-purple;
+         color: $black;
          font-size: 105%;
+         -webkit-text-stroke:  0.02rem $light-blue;
        }
      }
    }
-  }
-
-  .stage-subtext {
-    font-size: 2.2rem;
-    margin-bottom: $build-unit*6;
-    max-width: 600px;
-    color: $white;
   }
 
 

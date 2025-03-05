@@ -1,12 +1,13 @@
+@use "sass:color";
 
 
 // Fonts
 $font-family: 'Arial, sans-serif';
-$base-font-size: 1.5rem;
-$base-line-height: 2.75rem;
-$small-font-size: 0.5rem;
-$header-font-size: 3rem;
-$button-font-size: 1.5rem;
+$base-font-size: 2rem;
+$base-line-height: 3rem;
+$small-font-size: 1rem;
+$header-font-size: 4rem;
+$button-font-size: 2rem;
 
 $footer-header-font-size: 2rem;
 $footer-base-font-size: 1rem;
@@ -24,32 +25,40 @@ $border-radius-cards: $build-unit;
 
 //company colors
 $white: #fff;
+$grey: #D3D3D3FF;
 $light-blue: #90d8f4;
 $blue: #82baf0;
 $dark-blue: #223a76;
 $lila: #a838f0;
 $rouge: #402a5c;
+$rouge-dark10: color.adjust($rouge, $lightness: -10%);
 $purple: #3d3477;
-$purple-25: lighten($purple, 25%);
+$purple-light20: color.adjust($purple, $lightness: 20%);
+$purple-dark20: color.adjust($purple, $lightness: -20%);
 $light-purple: #614ec5;
 $black: #000;
 $black-blue: #203973;
-$grey-blue: #678ac8;
+$grey-blue: #021634;
 
   // Colors
 $primary-color: $light-blue;
+$primary-color-dark25: color.adjust($primary-color, $lightness: -25%);
 $secondary-color: $dark-blue;
 $text-color: $purple;
 $background-color: $black;
 
-$stroke-primary: 0.04rem $purple-25;
-$stroke-primary-small: 0.01rem $purple-25;
-$stroke-primary-hover: 0.04rem darken($primary-color, 25%);
-$header-stroke: 0.1rem $light-blue;
-$stage-stroke: 0.1rem $dark-blue;
-$no-stroke: 0.0rem #fff;
-$base-stroke: 0.04rem $light-blue;
-$small-stroke: 0.01rem $light-blue;
+$stroke-primary: 0.04rem $purple-light20;
+$stroke-primary-small: 0.01rem $purple-light20;
+$webkit-no-stroke: 0.0rem #fff;
+$webkit-default-stroke: 0.01rem $primary-color;
+$webkit-primary-stroke: 0.1rem $primary-color;
+$webkit-primary-stroke-header: 0.25rem $primary-color;
+$stroke-primary-hover: 0.04rem $primary-color-dark25;
+
+$header-stroke: $webkit-primary-stroke;
+$lang-stroke: $webkit-default-stroke;
+$stage-stroke-header: $webkit-primary-stroke-header;
+$stage-stroke-text: $webkit-primary-stroke;
 
 //Nav
 $navbar-height: 4.5rem;
