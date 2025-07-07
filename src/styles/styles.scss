@@ -17,7 +17,16 @@ body {
   font-size: $header-font-size;
   line-height: $header-font-size;
   -webkit-text-stroke: $header-stroke;
-  font-weight: bold;
+  font-weight: bolder;
   text-align: center;
   margin: 0;
+}
+
+.text-zoom {
+  &:hover {
+    zoom: 115%;
+    padding: $build-unit*4;
+    padding-top: unset;
+    font-weight: bolder;
+  }
 }

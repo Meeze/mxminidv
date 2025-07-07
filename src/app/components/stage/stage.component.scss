@@ -52,6 +52,7 @@
       //zoom: 110%;
       background-color: $grey;
       border-radius: 2px;
+      -webkit-text-stroke: unset;
     }
 
   }
@@ -65,8 +66,8 @@
     margin-bottom: $build-unit*12;
 
    .stage-button {
-     min-width: 12.5vw;
-     min-height: 5vh;
+     min-width: 15vw;
+     min-height: 7.5vh;
      background-color: lighten($dark-blue, 10%);
      border: $build-unit/4 solid lighten($dark-blue, 10%);
      border-radius: $border-radius;
@@ -81,7 +82,6 @@
        text-decoration: none;
        &:hover {
          color: $black;
-         font-size: 105%;
          -webkit-text-stroke:  0.02rem $light-blue;
        }
      }

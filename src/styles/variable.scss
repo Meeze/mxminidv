@@ -3,7 +3,8 @@
 
 // Fonts
 $font-family: 'Arial, sans-serif';
-$base-font-size: 2rem;
+$base-font-size: 2.5rem;
+$base-font-size-desktop: 3rem;
 $base-line-height: 3rem;
 $small-font-size: 1rem;
 $header-font-size: 4rem;
@@ -52,6 +53,7 @@ $stroke-primary-small: 0.01rem $purple-light20;
 $webkit-no-stroke: 0.0rem #fff;
 $webkit-default-stroke: 0.01rem $primary-color;
 $webkit-primary-stroke: 0.1rem $primary-color;
+$webkit-primary-stroke-black: 0.1rem $black-blue;
 $webkit-primary-stroke-header: 0.25rem $primary-color;
 $stroke-primary-hover: 0.04rem $primary-color-dark25;
 
