@@ -32,6 +32,11 @@ export const routes: Routes = [
       import('./alina-banner/alina-banner.component').then((m) => m.AlinaBannerComponent),
   },
   {
+    path: 'test',
+    loadComponent: () =>
+      import('./test/test.component').then((m) => m.TestComponent),
+  },
+  {
     path: '**',
     redirectTo: 'home',
   },
