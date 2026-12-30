@@ -40,7 +40,7 @@ describe('Application shell', () => {
     ['/contact', 'app-contact'],
     ['/services', 'app-services'],
     ['/impress', 'app-impress'],
-    ['/attention', 'app-alina-banner'],
+    ['/attention', 'app-not-found'],
     ['/missing', 'app-not-found'],
   ]) {
     it('renders ' + path + ' with one main heading', async () => {

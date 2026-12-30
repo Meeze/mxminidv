@@ -23,11 +23,6 @@ export const routes: Routes = [
     loadComponent: () => import('./impress/impress.component').then((m) => m.ImpressComponent),
   },
   {
-    path: 'attention',
-    loadComponent: () =>
-      import('./alina-banner/alina-banner.component').then((m) => m.AlinaBannerComponent),
-  },
-  {
     path: '**',
     loadComponent: () => import('./not-found/not-found.component').then((m) => m.NotFoundComponent),
   },
