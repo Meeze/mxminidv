@@ -1,0 +1,14 @@
+<footer>
+  <div class="wrap">
+    <strong>© {{ year }} {{ brand() }}</strong>
+    @for (link of links(); track link.path) {
+      <a [routerLink]="link.path">{{ link.label }}</a>
+    }
+    @if (email()) {
+      <a [href]="'mailto:' + email()">{{ email() }}</a>
+    }
+    @for (profile of profiles(); track profile.href) {
+      <a [href]="profile.href" rel="noopener noreferrer">{{ profile.label }}</a>
+    }
+  </div>
+</footer>

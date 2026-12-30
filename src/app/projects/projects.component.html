@@ -1,0 +1,15 @@
+@let t = page.copy();
+<section class="wrap about">
+  <div>
+    <p class="eyebrow">{{ t.nav.projects }}</p>
+    <h1>{{ t.about.title }}</h1>
+    <p>{{ t.about.intro }}</p>
+    <p>{{ t.about.detail }}</p>
+    <a class="button" [routerLink]="page.home().inquire.path">
+      {{ t.inquire }}
+      <app-icon name="arrow-right" />
+    </a>
+  </div>
+  <img [src]="page.config.tape" [alt]="t.stage.alt" width="1536" height="1024" />
+</section>
+<app-steps [items]="page.home().steps" [title]="t.how" />

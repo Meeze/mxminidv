@@ -1,0 +1,49 @@
+<nav class="wrap" [attr.aria-label]="labels().main">
+  <a routerLink="/home" class="brand" (click)="expanded.set(false)">
+    <img [src]="logo()" width="40" height="36" alt="" />
+    {{ brand() }}
+  </a>
+  <div id="navigation" [class.open]="expanded()" class="links">
+    @for (item of links(); track item.path) {
+      <a
+        #navLink
+        [routerLink]="item.path"
+        routerLinkActive="current"
+        ariaCurrentWhenActive="page"
+        (click)="expanded.set(false)"
+      >
+        {{ item.label }}
+      </a>
+    }
+  </div>
+  <div class="tools">
+    <label>
+      <app-icon name="globe" />
+      {{ lang().toUpperCase() }}
+      <app-icon name="chevron-down" />
+      <select
+        [value]="lang()"
+        [attr.aria-label]="labels().language"
+        (change)="languageChange.emit(languages.value === 'en' ? 'en' : 'de')"
+        #languages
+      >
+        <option value="de">Deutsch</option>
+        <option value="en">English</option>
+      </select>
+    </label>
+    <a class="button" [routerLink]="action().path" (click)="expanded.set(false)">
+      {{ action().label }}
+      <app-icon name="arrow-up-right" />
+    </a>
+    <button
+      #toggle
+      class="toggle"
+      aria-controls="navigation"
+      [attr.aria-expanded]="expanded()"
+      [attr.aria-label]="expanded() ? labels().close : labels().menu"
+      (click)="toggleMenu()"
+    >
+      <app-icon [name]="expanded() ? 'x' : 'menu'" />
+    </button>
+  </div>
+</nav>

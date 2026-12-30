@@ -1,0 +1,55 @@
+:host {
+  display: block;
+  container-type: inline-size;
+  width: 100%;
+}
+form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.wide {
+  grid-column: 1/-1;
+}
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-weight: 650;
+  font-size: 0.9rem;
+}
+select,
+input,
+textarea {
+  width: 100%;
+  border: 1px solid #ffffff38;
+  background: #0d0e1c;
+  border-radius: 9px;
+  padding: 0.68rem 0.8rem;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+textarea {
+  resize: vertical;
+}
+small:empty {
+  display: none;
+}
+small,
+[role='alert'] {
+  color: #ffb1bf;
+  font-size: 0.85rem;
+}
+p {
+  font-size: 0.9rem;
+}
+p[role='status'] {
+  color: #8feadd;
+  margin-bottom: 1rem;
+}
+@container (max-width:27rem) {
+  form {
+    grid-template-columns: 1fr;
+  }
+}

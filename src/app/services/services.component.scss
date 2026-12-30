@@ -1,0 +1,32 @@
+@use 'breakpoints' as bp;
+.formats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+}
+article {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: 1.3rem;
+  padding: clamp(1.5rem, 2vw, 2.25rem);
+  border-radius: 16px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+article > app-icon {
+  color: var(--violet);
+  --icon: 2.3rem;
+}
+h2 {
+  font-size: 1.7rem;
+}
+a {
+  margin-top: auto;
+}
+@media (max-width: bp.$tablet) {
+  .formats {
+    grid-template-columns: 1fr;
+  }
+}

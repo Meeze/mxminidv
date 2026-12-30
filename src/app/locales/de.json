@@ -1,0 +1,91 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "services": "Leistungen",
+    "projects": "Über uns",
+    "contact": "Kontakt",
+    "impress": "Impressum",
+    "menu": "Menü",
+    "main": "Hauptnavigation",
+    "language": "Sprache",
+    "skip": "Zum Inhalt",
+    "close": "Schließen"
+  },
+  "inquire": "Anfrage starten",
+  "how": "So funktioniert’s",
+  "stage": {
+    "eyebrow": "MiniDV & VHS Digitalisierung",
+    "headline": "Alte Bänder.",
+    "accent": "Neues Leben.",
+    "text": "Wir digitalisieren deine MiniDV- und VHS-Kassetten als MP4. So kannst du deine Erinnerungen wieder ansehen und mit deiner Familie teilen.",
+    "alt": "MiniDV-Kassette mit der Aufschrift Sommer ’99"
+  },
+  "steps": {
+    "send": {
+      "title": "Kassetten einschicken",
+      "text": "Sag uns, welche Bänder du hast. Nach dem Angebot bekommst du alle Infos für den Versand."
+    },
+    "convert": {
+      "title": "Wir digitalisieren",
+      "text": "Wir spielen deine Bänder ab und übertragen die Aufnahmen in Echtzeit ins MP4-Format."
+    },
+    "receive": {
+      "title": "Filme erhalten",
+      "text": "Du erhältst deine Videos als Download oder auf einem USB-Stick und bekommst deine Bänder zurück."
+    }
+  },
+  "services": {
+    "title": "Von der Kassette zur MP4",
+    "lead": "Wähle dein Format. Menge und Ausgabe kannst du im nächsten Schritt angeben.",
+    "medium": {
+      "minidv": "MiniDV",
+      "vhs": "VHS",
+      "other": "Anderes Format / unsicher"
+    },
+    "description": {
+      "minidv": "Die kleinen Kassetten aus deinem digitalen Camcorder. Wähle MiniDV, wenn das Zeichen „Mini DV“ auf der Hülle steht.",
+      "vhs": "Die großen Videokassetten aus dem Videorekorder. Für kleinere VHS-C-Bänder frag bitte unter „Anderes Format“ an.",
+      "other": "Du kannst das Format nicht zuordnen oder hast verschiedene Bänder? Beschreibe uns die Beschriftung und Größe."
+    },
+    "action": "Anfragen",
+    "delivery": {
+      "download": "Download",
+      "usb": "USB-Stick",
+      "undecided": "Noch offen"
+    }
+  },
+  "about": {
+    "title": "Erinnerungen aus dem Camcorder",
+    "intro": "Auf der Kassette steht „Sommer ’99“. Was genau drauf ist, weiß in der Familie keiner mehr. Mit MxMedia holen wir diese Filme wieder auf den Bildschirm.",
+    "detail": "Wir übertragen private Aufnahmen von MiniDV und VHS auf ein Format, das du heute abspielen kannst. Vor dem Versand klären wir mit dir, welche Bänder du hast und wie du deine Dateien erhalten möchtest.",
+    "help": "Unsicher beim Format?",
+    "advice": "Schon die Aufschrift auf deiner Kassette hilft uns weiter. Beschreibe sie kurz in deiner Anfrage."
+  },
+  "form": {
+    "title": "Digitalisierung anfragen",
+    "intro": "Erzähl uns von deinen Kassetten. Deine Anfrage ist unverbindlich.",
+    "format": "Bandformat",
+    "amount": "Anzahl der Kassetten",
+    "output": "Ausgabe",
+    "name": "Name",
+    "email": "E-Mail-Adresse",
+    "note": "Nachricht (optional)",
+    "nameError": "Bitte gib deinen Namen ein.",
+    "mailError": "Bitte gib eine gültige E-Mail-Adresse ein.",
+    "amountError": "Bitte gib eine ganze Zahl von 1 bis 999 ein.",
+    "pending": "Wird gesendet…",
+    "submit": "Anfrage senden",
+    "done": "Deine Anfrage ist bei uns eingegangen.",
+    "error": "Senden fehlgeschlagen. Deine Eingaben bleiben erhalten. Bitte versuche es erneut.",
+    "offline": "Der Versand ist hier deaktiviert. Du kannst deine Anfrage als Textdatei auf deinem Gerät speichern.",
+    "save": "Entwurf speichern",
+    "saved": "Textdatei erstellt. Es wurde nichts versendet.",
+    "again": "Weitere Anfrage",
+    "dialog": "Kontakt aufnehmen",
+    "social": "Weitere Kontaktmöglichkeiten"
+  },
+  "legal": {
+    "empty": "Die Anbieterangaben sind noch nicht hinterlegt."
+  },
+  "missing": "Diese Seite wurde nicht gefunden."
+}

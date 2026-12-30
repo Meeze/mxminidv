@@ -1,0 +1,46 @@
+:host {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex: 1;
+  outline: none;
+}
+.skip {
+  position: fixed;
+  left: 1rem;
+  top: -8rem;
+  z-index: 10;
+  padding: 1rem;
+  background: var(--panel);
+}
+.skip:focus {
+  top: 1rem;
+}
+.chat {
+  position: fixed;
+  bottom: 1.45rem;
+  right: 1.65rem;
+  background: linear-gradient(135deg, #9565ff, #663ee8);
+  border: 1px solid #c6b5ff60;
+  box-shadow: 0 5px 25px #07021870;
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  --icon: 26px;
+  z-index: 3;
+}
+.chat:hover {
+  background: #885ffa;
+}
+@media (max-width: 40rem) {
+  .chat {
+    right: 1rem;
+    bottom: 1rem;
+    width: 48px;
+    height: 48px;
+  }
+}

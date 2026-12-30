@@ -1,0 +1,27 @@
+@use 'breakpoints' as bp;
+.about {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 3rem;
+  padding-block: 4rem;
+  border-bottom: 1px solid var(--line);
+}
+div {
+  display: grid;
+  justify-items: start;
+  gap: 1.3rem;
+}
+img {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 0 50px #8553fc40);
+}
+@media (max-width: bp.$tablet) {
+  .about {
+    grid-template-columns: 1fr;
+  }
+  img {
+    max-width: 30rem;
+  }
+}

@@ -1,0 +1,15 @@
+<section class="wrap">
+  <h2>{{ title() }}</h2>
+  <ol>
+    @for (step of items(); track step.icon; let i = $index) {
+      <li>
+        <header>
+          <app-icon [name]="step.icon" />
+          <span aria-hidden="true">0{{ i + 1 }}</span>
+        </header>
+        <h3>{{ step.title }}</h3>
+        <p>{{ step.text }}</p>
+      </li>
+    }
+  </ol>
+</section>

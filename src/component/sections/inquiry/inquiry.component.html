@@ -1,0 +1,91 @@
+@let t = copy().form;
+@let labels = copy().services;
+@let id = prefix();
+@if (result() === 'done') {
+  <p role="status">{{ t.done }}</p>
+  <button type="button" class="button" (click)="result.set(null)">{{ t.again }}</button>
+} @else {
+  <form [formGroup]="form" (ngSubmit)="submit()" novalidate>
+    <label>
+      {{ t.format }}
+      <select formControlName="medium">
+        @for (key of media(); track key) {
+          <option [value]="key">{{ labels.medium[key] }}</option>
+        }
+      </select>
+    </label>
+    <label>
+      {{ t.amount }}
+      <input
+        type="number"
+        formControlName="quantity"
+        min="1"
+        max="999"
+        step="1"
+        required
+        [attr.aria-describedby]="id + '-amount'"
+      />
+      <small [id]="id + '-amount'">
+        @if (fields.quantity.touched && fields.quantity.invalid) {
+          {{ t.amountError }}
+        }
+      </small>
+    </label>
+    <label class="wide">
+      {{ t.output }}
+      <select formControlName="delivery">
+        @for (option of options(); track option) {
+          <option [value]="option">{{ labels.delivery[option] }}</option>
+        }
+      </select>
+    </label>
+    <label>
+      {{ t.name }}
+      <input
+        formControlName="name"
+        required
+        autocomplete="name"
+        maxlength="100"
+        [attr.aria-describedby]="id + '-name'"
+      />
+      <small [id]="id + '-name'">
+        @if (fields.name.touched && fields.name.invalid) {
+          {{ t.nameError }}
+        }
+      </small>
+    </label>
+    <label>
+      {{ t.email }}
+      <input
+        formControlName="email"
+        type="email"
+        autocomplete="email"
+        maxlength="254"
+        required
+        [attr.aria-describedby]="id + '-email'"
+      />
+      <small [id]="id + '-email'">
+        @if (fields.email.touched && fields.email.invalid) {
+          {{ t.mailError }}
+        }
+      </small>
+    </label>
+    <label class="wide">
+      {{ t.note }}
+      <textarea formControlName="message" rows="3" maxlength="2000"></textarea>
+    </label>
+    @if (!service.enabled) {
+      <p class="wide">{{ t.offline }}</p>
+    }
+    <button class="button wide" type="submit" [disabled]="pending()">
+      {{ pending() ? t.pending : service.enabled ? t.submit : t.save }}
+      <app-icon [name]="service.enabled ? 'send' : 'download'" />
+    </button>
+    @if (result() === 'error') {
+      <p class="wide" role="alert">{{ t.error }}</p>
+    }
+    @if (result() === 'saved') {
+      <p class="wide" role="status">{{ t.saved }}</p>
+    }
+  </form>
+}

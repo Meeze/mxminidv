@@ -1,0 +1,39 @@
+@let stage = content();
+<section>
+  <div class="wrap">
+    <div class="copy">
+      <p class="eyebrow">{{ stage.eyebrow }}</p>
+      <h1>
+        {{ stage.headline }}
+        <br />
+        <span>{{ stage.accent }}</span>
+      </h1>
+      <p class="intro">{{ stage.text }}</p>
+      <div class="actions">
+        <a class="button" [routerLink]="stage.primary.path">
+          {{ stage.primary.label }}
+          <app-icon name="arrow-right" />
+        </a>
+        <a
+          class="button secondary"
+          [routerLink]="stage.secondary.path"
+          [fragment]="stage.secondary.fragment"
+        >
+          <app-icon name="play" />
+          {{ stage.secondary.label }}
+        </a>
+      </div>
+    </div>
+    <div class="viewfinder">
+      <div class="readout" aria-hidden="true">
+        <span class="rec">REC</span>
+        <span class="battery"></span>
+      </div>
+      <img [src]="stage.image" width="1536" height="1024" fetchpriority="high" [alt]="stage.alt" />
+      <div class="readout" aria-hidden="true">
+        <span>SP</span>
+        <span>00:19:59:12</span>
+      </div>
+    </div>
+  </div>
+</section>

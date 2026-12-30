@@ -1,0 +1,17 @@
+footer {
+  border-top: 1px solid var(--line);
+  background: #090914;
+}
+.wrap {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.4rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  padding: 2.5rem 4rem 2.5rem 0;
+}
+strong {
+  margin-right: auto;
+  color: white;
+}

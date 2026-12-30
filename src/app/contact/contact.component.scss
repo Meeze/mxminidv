@@ -1,0 +1,27 @@
+@use 'breakpoints' as bp;
+.page {
+  grid-template-columns: 2fr 3fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: start;
+}
+div {
+  display: grid;
+  gap: 1.25rem;
+}
+h1 {
+  font-size: clamp(2rem, 4vw, 3.8rem);
+}
+h2 {
+  font-size: 1.25rem;
+}
+app-inquiry {
+  padding: clamp(1rem, 3vw, 2.25rem);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+}
+@media (max-width: bp.$tablet) {
+  .page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

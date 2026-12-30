@@ -1,0 +1,13 @@
+@let content = page.home();
+<app-stage [content]="content.stage" />
+<app-steps id="ablauf" [title]="page.copy().how" [items]="content.steps" />
+<section class="wrap help">
+  <div>
+    <h2>{{ page.copy().about.help }}</h2>
+    <p>{{ page.copy().about.advice }}</p>
+  </div>
+  <a class="button secondary" routerLink="/services">
+    {{ page.copy().nav.services }}
+    <app-icon name="arrow-right" />
+  </a>
+</section>

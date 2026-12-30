@@ -1,0 +1,14 @@
+.banner {
+  display: grid;
+  min-height: 300px;
+  place-items: center;
+  background: radial-gradient(#38205f, transparent 70%);
+}
+h1 {
+  animation: color-fade 3s ease-in-out alternate infinite;
+}
+@keyframes color-fade {
+  to {
+    color: #00d1b2;
+  }
+}

@@ -1,0 +1,11 @@
+<dialog #panel aria-labelledby="dialog-title" (click)="$event.target === panel && close()">
+  <div>
+    <header>
+      <h2 id="dialog-title">{{ title() }}</h2>
+      <button type="button" (click)="close()" [attr.aria-label]="closeLabel()">
+        <app-icon name="x" />
+      </button>
+    </header>
+    <ng-content />
+  </div>
+</dialog>

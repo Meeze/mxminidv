@@ -1,0 +1,91 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "About us",
+    "contact": "Contact",
+    "impress": "Legal notice",
+    "menu": "Menu",
+    "main": "Main navigation",
+    "language": "Language",
+    "skip": "Skip to content",
+    "close": "Close"
+  },
+  "inquire": "Start an inquiry",
+  "how": "How it works",
+  "stage": {
+    "eyebrow": "MiniDV & VHS digitization",
+    "headline": "Old tapes.",
+    "accent": "New life.",
+    "text": "We convert your MiniDV and VHS tapes to MP4 so you can watch your memories again and share them with family.",
+    "alt": "MiniDV tape labeled Sommer ’99"
+  },
+  "steps": {
+    "send": {
+      "title": "Send your tapes",
+      "text": "Tell us what you have. After the quote, we’ll send you packing and shipping instructions."
+    },
+    "convert": {
+      "title": "We digitize",
+      "text": "We play your tapes and transfer the footage to MP4 in real time."
+    },
+    "receive": {
+      "title": "Get your films",
+      "text": "Receive your videos as a download or on a USB drive, along with your original tapes."
+    }
+  },
+  "services": {
+    "title": "From tape to MP4",
+    "lead": "Choose a format. You can specify quantity and delivery in the next step.",
+    "medium": {
+      "minidv": "MiniDV",
+      "vhs": "VHS",
+      "other": "Other format / unsure"
+    },
+    "description": {
+      "minidv": "Small tapes from a digital camcorder. Choose MiniDV if the case carries the “Mini DV” logo.",
+      "vhs": "Full-size tapes from a VCR. For smaller VHS-C tapes, please select “Other format”.",
+      "other": "Not sure what you have, or have several formats? Describe the size and markings on your tapes."
+    },
+    "action": "Inquire",
+    "delivery": {
+      "download": "Download",
+      "usb": "USB drive",
+      "undecided": "Undecided"
+    }
+  },
+  "about": {
+    "title": "Memories from your camcorder",
+    "intro": "The label says “Summer ’99”. Nobody in the family remembers what’s on that tape. At MxMedia we bring those films back to your screen.",
+    "detail": "We transfer home movies from MiniDV and VHS tapes into a format you can play today. Before you ship, we’ll discuss your tapes and how you want to receive your files.",
+    "help": "Unsure of the format?",
+    "advice": "Even the markings on a tape can help. Include a short description in your inquiry."
+  },
+  "form": {
+    "title": "Ask about digitization",
+    "intro": "Tell us about your tapes. There’s no obligation to order.",
+    "format": "Tape format",
+    "amount": "Number of tapes",
+    "output": "Delivery",
+    "name": "Name",
+    "email": "Email address",
+    "note": "Message (optional)",
+    "nameError": "Please enter your name.",
+    "mailError": "Please enter a valid email address.",
+    "amountError": "Enter a whole number between 1 and 999.",
+    "pending": "Sending…",
+    "submit": "Send inquiry",
+    "done": "We received your inquiry.",
+    "error": "Sending failed. Your entries are still here. Please try again.",
+    "offline": "Sending is disabled here. You can save the inquiry as a text file on your device.",
+    "save": "Save draft",
+    "saved": "Text file created. Nothing was sent.",
+    "again": "Another inquiry",
+    "dialog": "Get in touch",
+    "social": "More ways to reach us"
+  },
+  "legal": {
+    "empty": "Provider details have not been added yet."
+  },
+  "missing": "This page could not be found."
+}

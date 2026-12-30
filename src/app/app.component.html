@@ -1,0 +1,37 @@
+@let t = content();
+<button class="skip" (click)="focusContent()">{{ t.nav.skip }}</button>
+<app-nav
+  [links]="page.nav()"
+  [action]="page.home().inquire"
+  [brand]="page.config.brand"
+  [logo]="page.config.logo"
+  [lang]="page.locale.language()"
+  [labels]="t.nav"
+  (languageChange)="page.locale.select($event)"
+/>
+<main #main tabindex="-1"><router-outlet /></main>
+<app-footer
+  [brand]="page.config.brand"
+  [links]="footer()"
+  [email]="page.config.contactEmail"
+  [profiles]="page.config.profiles"
+/>
+@if (!isContact()) {
+  <button
+    class="chat"
+    [attr.aria-label]="t.form.dialog"
+    aria-haspopup="dialog"
+    (click)="contact.open()"
+  >
+    <app-icon name="message-circle" />
+  </button>
+  <app-dialog #contact [title]="t.form.dialog" [closeLabel]="t.nav.close">
+    <app-inquiry
+      [copy]="t"
+      [language]="page.locale.language()"
+      [media]="page.config.media"
+      [options]="page.config.delivery"
+      prefix="quick"
+    />
+  </app-dialog>
+}
